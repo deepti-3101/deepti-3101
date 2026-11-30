@@ -1,22 +1,19 @@
 
 <h1>Hello<span class="wave">👋</span>, I’m deepti!</h1>
-
-<table>
-  <tr>
-    <td>
-      <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="100" />
-    </td>
-    <td>
-      <a href="https://www.linkedin.com/in/deepti-arunachalam/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="80" /></a>&nbsp;
-      <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="65" /></a>&nbsp;
-      <a href="https://github.com/deepti-3101?tab=repositories"><img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=white" width="80" /></a>&nbsp;
-      <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="90" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
+<div id="header" >
+  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="130"/>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/deepti-arunachalam/">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"  width="100" alt="LinkedIn Badge"/>&nbsp;&nbsp;&nbsp;
+     </a>
+  <a href="mailto:arunachalam.deepti@gmail.com">
+    <img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="77.8" alt="Gmail Badge">&nbsp;&nbsp;&nbsp;
+    </a>
+    <a href="https://github.com/deepti-3101?tab=repositories">
+  <img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=white" width="100" alt="GitHub Badge">&nbsp;&nbsp;&nbsp;
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt=""/>
+</div>
+<hr>
 I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖 ) depending on what the project requires. I love exploring new tech stack 💻 and leveraging them to build cool stuffs 🛠️.
 
 <br>
