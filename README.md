@@ -34,7 +34,6 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
 <h3>Languages</h3>
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/java" title="Java" alt="Java" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/javascript" title="JavaScript" alt="JavaScript" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/kotlin" title="Kotlin" alt="Kotlin" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/python" title="Python" alt="Python" width="40" height="40"/>
