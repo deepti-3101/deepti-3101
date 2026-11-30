@@ -77,7 +77,6 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
   <img src="https://cdn.simpleicons.org/selenium" title="Selenium" alt="Selenium" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/swagger" title="Swagger" alt="Swagger" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/eclipseide" title="Eclipse" alt="Eclipse" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/visualstudio" title="Visual Studio" alt="Visual Studio" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/confluence" title="Confluence" alt="Confluence" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/latex" title="LaTeX" alt="LaTeX" width="40" height="40"/>
 </p>
@@ -90,7 +89,6 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
   <img src="https://cdn.simpleicons.org/huggingface" title="Hugging Face" alt="Hugging Face" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/claude" title="Claude" alt="Claude" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/figma" title="Figma" alt="Figma" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/canva" title="Canva" alt="Canva" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/blender" title="Blender" alt="Blender" width="40" height="40"/>
 </p>
 
