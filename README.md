@@ -68,8 +68,3 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=deepti-3101&theme=windows-dark&border_radius=5.5&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
 
-
-<!---
-deepti-3101/deepti-3101 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
