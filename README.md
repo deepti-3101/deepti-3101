@@ -1,5 +1,5 @@
 
-<h1>Hello<span class="wave">👋</span>, I’m deepti!</h1>
+<h1>Hello<span class="wave">👋</span>, I’m Deepti!</h1>
 
 <div id="header">
   <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="130"/>&nbsp;&nbsp;&nbsp;
