@@ -1,16 +1,24 @@
 
 <h1>Hello<span class="wave">👋</span>, I’m deepti!</h1>
 
-<div id="header">
-  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="130" alt="Coding animation" />
+
+<div align="left">
+  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="130" align="middle" />
 
   &nbsp;&nbsp;&nbsp;
 
-  <a href="https://www.linkedin.com/in/deepti-arunachalam/"> <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="150" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="117" alt="Gmail" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/deepti-3101?tab=repositories"><img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=white" width="150" alt="GitHub" /></a>&nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/deepti-arunachalam/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="100" align="middle" /></a>
+  &nbsp;&nbsp;
+
+  <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="78" align="middle" /></a>
+  &nbsp;&nbsp;
+
+  <a href="https://github.com/deepti-3101?tab=repositories"><img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=white" width="100" align="middle" /></a>
+  &nbsp;&nbsp;
+
+  <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="100" align="middle" />
 </div>
+
 
 <br>
 
