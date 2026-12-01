@@ -10,36 +10,39 @@
 
 <hr>
 
-<!-- Introduction & LeetCode Stats -->
+<!-- LEFT: LeetCode Stats -->
 
-<div>
-  <a href="https://leetcode.com/u/Deepti31/">
-    <img align="left" width="48%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
-  </a>
+<a href="https://leetcode.com/u/Deepti31/">
+  <img align="left" width="48%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
+</a>
 
-  <p>
-    I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
-  </p>
-</div>
+<!-- RIGHT: Introduction -->
 
-<br clear="all"/>
-<br>
+<p>
+  I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
+</p>
 
-<!-- More About Me -->
+<!-- RIGHT: Tech Stack GIF -->
 
-<div>
-  <img align="right" width="42%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
+<img align="right" width="42%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
 
-  <h2>🧐 More About Me :</h2>
+<!-- Start left column below LeetCode card -->
 
-  🔭 Currently building things with Angular. <br>
-  🤝 Always up for collaborating on Python projects. <br>
-  🌱 Currently navigating the art of switching jobs. Wish me luck! <br>
-  👨🏻‍💻 Explore my projects and experiments on GitHub. <br>
-  💬 Got a tech question? Let's talk. <br>
-  📫 My LinkedIn inbox is always open. <br>
-  📚 Usually found somewhere between a good book and a plot twist.
-</div>
+<br clear="left"/>
+
+<!-- LEFT: More About Me -->
+
+<h2>🧐 More About Me :</h2>
+
+🔭 Currently building things with Angular. <br>
+🤝 Always up for collaborating on Python projects. <br>
+🌱 Currently navigating the art of switching jobs. Wish me luck! <br>
+👨🏻‍💻 Explore my projects and experiments on GitHub. <br>
+💬 Got a tech question? Let's talk. <br>
+📫 My LinkedIn inbox is always open. <br>
+📚 Usually found somewhere between a good book and a plot twist.
+
+<!-- End both columns -->
 
 <br clear="all"/>
 <br>
