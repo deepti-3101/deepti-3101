@@ -2,7 +2,7 @@
 <h1>Hello<span class="wave">👋</span>, I’m Deepti!</h1>
 
 <div id="header">
-  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="130"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="150"/>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/deepti-arunachalam/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn Badge"/></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="77.8" alt="Gmail Badge"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt="Profile Views"/>
@@ -14,7 +14,7 @@
 
 <p>
   <a href="https://leetcode.com/u/Deepti31/">
-    <img align="left" width="48%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=100&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
+    <img align="left" width="40%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=100&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
   </a>
 
   I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
