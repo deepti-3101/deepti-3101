@@ -31,7 +31,7 @@
 📫 My LinkedIn inbox is always open. <br>
 📚 Usually found somewhere between a good book and a plot twist. <br>
 
-<br>
+<br><br>
 
 <!-- LANGUAGES AND TOOLS -->
 
