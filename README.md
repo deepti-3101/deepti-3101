@@ -10,40 +10,33 @@
 
 <hr>
 
-<!-- LEETCODE STATS + ABOUT ME -->
+<!-- LEETCODE STATS & INTRODUCTION -->
 
-<div style="display: flex; align-items: stretch; gap: 24px; width: 100%;">
+<p>
+  <a href="https://leetcode.com/u/Deepti31/">
+    <img align="left" width="48%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
+  </a>
 
-  <!-- LEFT: LEETCODE -->
-  <div style="flex: 1; min-width: 0;">
-    <a href="https://leetcode.com/u/Deepti31/">
-      <img
-        src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=430&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8"
-        width="100%"
-        alt="LeetCode Stats"
-      />
-    </a>
-  </div>
+  I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
+</p>
 
-  <!-- RIGHT: INTRODUCTION + MORE ABOUT ME -->
-  <div style="flex: 1; min-width: 0;">
+<br clear="left"/>
 
-    I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
+<!-- MORE ABOUT ME & GIF -->
 
-    <h2>🧐 More About Me :</h2>
+<h2>🧐 More About Me :</h2>
 
-    🔭 Currently building things with Angular. <br>
-    🤝 Always up for collaborating on Python projects. <br>
-    🌱 Currently navigating the art of switching jobs. Wish me luck! <br>
-    👨🏻‍💻 Explore my projects and experiments on GitHub. <br>
-    💬 Got a tech question? Let's talk. <br>
-    📫 My LinkedIn inbox is always open. <br>
-    📚 Usually found somewhere between a good book and a plot twist.
+<img align="right" width="48%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
 
-  </div>
-</div>
+🔭 Currently building things with Angular. <br>
+🤝 Always up for collaborating on Python projects. <br>
+🌱 Currently navigating the art of switching jobs. Wish me luck! <br>
+👨🏻‍💻 Explore my projects and experiments on GitHub. <br>
+💬 Got a tech question? Let's talk. <br>
+📫 My LinkedIn inbox is always open. <br>
+📚 Usually found somewhere between a good book and a plot twist.
 
-<br>
+<br clear="all"/>
 
 <!-- LANGUAGES AND TOOLS -->
 
