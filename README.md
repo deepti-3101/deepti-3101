@@ -24,13 +24,11 @@
 
 <!-- RIGHT: Tech Stack GIF -->
 
-<img align="right" width="42%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
-
-<!-- Start left column below LeetCode card -->
-
-<br clear="left"/>
+<img align="right" width="52%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
 
 <!-- LEFT: More About Me -->
+
+<br clear="left"/>
 
 <h2>🧐 More About Me :</h2>
 
@@ -42,7 +40,7 @@
 📫 My LinkedIn inbox is always open. <br>
 📚 Usually found somewhere between a good book and a plot twist.
 
-<!-- End both columns -->
+<!-- Clear both columns -->
 
 <br clear="all"/>
 
@@ -50,7 +48,11 @@
 
 <h2>🔨 Languages and Tools :</h2>
 
-<h3>Languages</h3>
+<table border="0" cellpadding="8" cellspacing="0" width="100%" style="border:none; border-collapse:collapse;">
+<tr>
+<td width="50%" valign="top" style="border:none;">
+
+<h3>💻 Languages, Frameworks & Libraries</h3>
 
 <p align="left">
   <img src="https://cdn.simpleicons.org/javascript" title="JavaScript" alt="JavaScript" width="40" height="40"/>
@@ -60,11 +62,6 @@
   <img src="https://cdn.simpleicons.org/dart" title="Dart" alt="Dart" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/html5" title="HTML5" alt="HTML5" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/css" title="CSS3" alt="CSS3" width="40" height="40"/>
-</p>
-
-<h3>Frameworks & Libraries</h3>
-
-<p align="left">
   <img src="https://cdn.simpleicons.org/angular" title="Angular" alt="Angular" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/react" title="React" alt="React" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/flutter" title="Flutter" alt="Flutter" width="40" height="40"/>
@@ -75,7 +72,10 @@
   <img src="https://cdn.simpleicons.org/bootstrap" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>
 </p>
 
-<h3>Databases & Cloud</h3>
+</td>
+<td width="50%" valign="top" style="border:none;">
+
+<h3>🗄️ Databases & Cloud</h3>
 
 <p align="left">
   <img src="https://cdn.simpleicons.org/mysql" title="MySQL" alt="MySQL" width="40" height="40"/>
@@ -83,7 +83,27 @@
   <img src="https://cdn.simpleicons.org/firebase" title="Firebase" alt="Firebase" width="40" height="40"/>
 </p>
 
-<h3>Developer Tools & Platforms</h3>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" style="border:none;">
+
+<h3>🤖 AI, Data Science & Design</h3>
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/anaconda" title="Anaconda" alt="Anaconda" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/jupyter" title="Jupyter" alt="Jupyter" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/huggingface" title="Hugging Face" alt="Hugging Face" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/claude" title="Claude" alt="Claude" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/figma" title="Figma" alt="Figma" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/blender" title="Blender" alt="Blender" width="40" height="40"/>
+</p>
+
+</td>
+<td width="50%" valign="top" style="border:none;">
+
+<h3>🛠️ Developer Tools & Platforms</h3>
 
 <p align="left">
   <img src="https://cdn.simpleicons.org/git" title="Git" alt="Git" width="40" height="40"/>
@@ -99,21 +119,12 @@
   <img src="https://cdn.simpleicons.org/latex" title="LaTeX" alt="LaTeX" width="40" height="40"/>
 </p>
 
-<h3>AI, Data Science & Design</h3>
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/anaconda" title="Anaconda" alt="Anaconda" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/jupyter" title="Jupyter" alt="Jupyter" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/huggingface" title="Hugging Face" alt="Hugging Face" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/claude" title="Claude" alt="Claude" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/figma" title="Figma" alt="Figma" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/blender" title="Blender" alt="Blender" width="40" height="40"/>
-</p>
-
-<br>
+</td>
+</tr>
+</table>
 
 <!-- GitHub Stats -->
 
-📊 My Stats :<br><br>
+<h2>📊 My GitHub Stats</h2>
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=deepti-3101&theme=windows-dark&border_radius=5.5&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
