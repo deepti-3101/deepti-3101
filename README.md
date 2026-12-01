@@ -26,7 +26,7 @@
 
 <h2>🧐 More About Me :</h2>
 
-<img align="right" hight = "40%" width="58%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
+<img align="right" hight = "10%" width="58%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
 
 🔭 Currently building things with Angular. <br>
 🤝 Always up for collaborating on Python projects. <br>
