@@ -14,7 +14,7 @@
 
 <p>
   <a href="https://leetcode.com/u/Deepti31/">
-    <img align="left" width="48%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
+    <img align="left" width="48%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=100&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
   </a>
 
   I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
@@ -26,7 +26,7 @@
 
 <h2>🧐 More About Me :</h2>
 
-<img align="right" width="48%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
+<img align="right" width="28%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
 
 🔭 Currently building things with Angular. <br>
 🤝 Always up for collaborating on Python projects. <br>
