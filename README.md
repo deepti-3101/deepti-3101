@@ -12,9 +12,10 @@
 
 <!-- INTRODUCTION: TWO COLUMNS -->
 
-<table width="100%" border="0" cellpadding="8" cellspacing="0">
-<tr>
-<td width="48%" valign="top">
+<table width="100%" border="0" frame="void" rules="none" cellpadding="8" cellspacing="0" style="border:none !important; border-collapse:collapse !important; background:transparent !important;">
+<tr style="border:none !important; background:transparent !important;">
+
+<td width="48%" valign="top" style="border:none !important; background:transparent !important;">
 
   <a href="https://leetcode.com/u/Deepti31/">
     <img src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" width="100%" alt="LeetCode Contest Stats"/>
@@ -32,7 +33,7 @@
 
 </td>
 
-<td width="52%" valign="top">
+<td width="52%" valign="top" style="border:none !important; background:transparent !important;">
 
   <p>
     I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
@@ -48,10 +49,11 @@
 
 <h2>🔨 Languages and Tools :</h2>
 
-<table width="100%" border="0" cellpadding="10" cellspacing="0">
+<table width="100%" border="0" frame="void" rules="none" cellpadding="10" cellspacing="0" style="border:none !important; border-collapse:collapse !important; background:transparent !important;">
 
-<tr>
-<td width="50%" valign="top">
+<tr style="border:none !important; background:transparent !important;">
+
+<td width="50%" valign="top" style="border:none !important; background:transparent !important;">
 
   <h3>💻 Languages, Frameworks & Libraries</h3>
 
@@ -75,7 +77,7 @@
 
 </td>
 
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border:none !important; background:transparent !important;">
 
   <h3>🗄️ Databases & Cloud</h3>
 
@@ -88,8 +90,9 @@
 </td>
 </tr>
 
-<tr>
-<td width="50%" valign="top">
+<tr style="border:none !important; background:transparent !important;">
+
+<td width="50%" valign="top" style="border:none !important; background:transparent !important;">
 
   <h3>🤖 AI, Data Science & Design</h3>
 
@@ -104,7 +107,7 @@
 
 </td>
 
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border:none !important; background:transparent !important;">
 
   <h3>🛠️ Developer Tools & Platforms</h3>
 
@@ -124,7 +127,6 @@
 
 </td>
 </tr>
-
 </table>
 
 <!-- GITHUB STATS -->
