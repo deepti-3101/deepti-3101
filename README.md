@@ -10,11 +10,11 @@
 
 <hr>
 
-<!-- TWO COLUMN INTRODUCTION -->
+<!-- INTRODUCTION: TWO COLUMNS -->
 
-<!-- LEFT COLUMN -->
-
-<div style="float:left; width:48%;">
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+<tr>
+<td width="48%" valign="top">
 
   <a href="https://leetcode.com/u/Deepti31/">
     <img src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" width="100%" alt="LeetCode Contest Stats"/>
@@ -30,11 +30,9 @@
   📫 My LinkedIn inbox is always open. <br>
   📚 Usually found somewhere between a good book and a plot twist.
 
-</div>
+</td>
 
-<!-- RIGHT COLUMN -->
-
-<div style="float:right; width:50%;">
+<td width="52%" valign="top">
 
   <p>
     I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
@@ -42,19 +40,18 @@
 
   <img src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="100%" alt="Tech Stack Animation"/>
 
-</div>
-
-<!-- CLEAR BOTH COLUMNS -->
-
-<br clear="all"/>
+</td>
+</tr>
+</table>
 
 <!-- LANGUAGES AND TOOLS -->
 
 <h2>🔨 Languages and Tools :</h2>
 
-<!-- TOP LEFT: LANGUAGES AND FRAMEWORKS -->
+<table width="100%" border="0" cellpadding="10" cellspacing="0">
 
-<div style="float:left; width:50%;">
+<tr>
+<td width="50%" valign="top">
 
   <h3>💻 Languages, Frameworks & Libraries</h3>
 
@@ -76,11 +73,9 @@
     <img src="https://cdn.simpleicons.org/bootstrap" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>
   </p>
 
-</div>
+</td>
 
-<!-- TOP RIGHT: DATABASES -->
-
-<div style="float:right; width:50%;">
+<td width="50%" valign="top">
 
   <h3>🗄️ Databases & Cloud</h3>
 
@@ -90,13 +85,11 @@
     <img src="https://cdn.simpleicons.org/firebase" title="Firebase" alt="Firebase" width="40" height="40"/>
   </p>
 
-</div>
+</td>
+</tr>
 
-<br clear="all"/>
-
-<!-- BOTTOM LEFT: AI AND DESIGN -->
-
-<div style="float:left; width:50%;">
+<tr>
+<td width="50%" valign="top">
 
   <h3>🤖 AI, Data Science & Design</h3>
 
@@ -109,11 +102,9 @@
     <img src="https://cdn.simpleicons.org/blender" title="Blender" alt="Blender" width="40" height="40"/>
   </p>
 
-</div>
+</td>
 
-<!-- BOTTOM RIGHT: DEVELOPER TOOLS -->
-
-<div style="float:right; width:50%;">
+<td width="50%" valign="top">
 
   <h3>🛠️ Developer Tools & Platforms</h3>
 
@@ -131,9 +122,10 @@
     <img src="https://cdn.simpleicons.org/latex" title="LaTeX" alt="LaTeX" width="40" height="40"/>
   </p>
 
-</div>
+</td>
+</tr>
 
-<br clear="all"/>
+</table>
 
 <!-- GITHUB STATS -->
 
