@@ -21,7 +21,7 @@
 </p>
 
 
-<h2>🧐 More About Me :</h2>
+<h3>🧐 More About Me :</h3>
 
 🔭 Currently building things with Angular. <br>
 🤝 Always up for collaborating on Python projects. <br>
