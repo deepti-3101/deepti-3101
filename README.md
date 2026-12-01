@@ -22,11 +22,9 @@
 
 <br clear="left"/>
 
-<!-- MORE ABOUT ME & GIF -->
+<!-- MORE ABOUT ME -->
 
 <h2>🧐 More About Me :</h2>
-
-<img align="right" hight = "10%" width="58%" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" alt="Tech Stack Animation"/>
 
 🔭 Currently building things with Angular. <br>
 🤝 Always up for collaborating on Python projects. <br>
@@ -34,9 +32,9 @@
 👨🏻‍💻 Explore my projects and experiments on GitHub. <br>
 💬 Got a tech question? Let's talk. <br>
 📫 My LinkedIn inbox is always open. <br>
-📚 Usually found somewhere between a good book and a plot twist.
+📚 Usually found somewhere between a good book and a plot twist. <br>
 
-<br clear="all"/>
+<br>
 
 <!-- LANGUAGES AND TOOLS -->
 
