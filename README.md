@@ -45,7 +45,6 @@
 <!-- End both columns -->
 
 <br clear="all"/>
-<br>
 
 <!-- Languages and Tools -->
 
