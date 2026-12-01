@@ -2,7 +2,7 @@
 <h1>Hello<span class="wave">👋</span>, I’m Deepti!</h1>
 
 <div id="header">
-  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="150"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="200"/>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/deepti-arunachalam/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn Badge"/></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="77.8" alt="Gmail Badge"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt="Profile Views"/>
@@ -31,7 +31,7 @@
 📫 My LinkedIn inbox is always open. <br>
 📚 Usually found somewhere between a good book and a plot twist. <br>
 
-<br><br>
+<br>
 
 <!-- LANGUAGES AND TOOLS -->
 
