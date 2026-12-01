@@ -34,7 +34,7 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
 <p align="center">
   <a href="https://leetcode.com/u/Deepti31/">
     <img
-      src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&theme=dark&font=Baloo_2&width=500&colors=0D1117,161B22,C9D1D9,FFFFFF,58A6FF,79C0FF,388BFD,1F6FEB"
+      src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=1&radius=8"
       width="65%"
       alt="LeetCode Contest Stats"
     />
