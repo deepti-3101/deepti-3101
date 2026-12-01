@@ -20,9 +20,6 @@
   I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
 </p>
 
-<br clear="left"/>
-
-<!-- MORE ABOUT ME -->
 
 <h2>🧐 More About Me :</h2>
 
