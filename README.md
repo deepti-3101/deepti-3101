@@ -5,17 +5,33 @@
   <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="130"/>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/deepti-arunachalam/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn Badge"/></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="77.8" alt="Gmail Badge"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/deepti-3101?tab=repositories"><img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=white" width="100" alt="GitHub Badge"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt="Profile Views"/>
 </div>
 
 <hr>
 
-I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖 ) depending on what the project requires. I love exploring new tech stack 💻 and leveraging them to build cool stuffs 🛠️.
+<table>
+<tr>
+<td width="42%" valign="middle" align="center">
+
+<a href="https://leetcode.com/u/Deepti31/">
+  <img src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=360&height=150&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" width="100%" alt="LeetCode Contest Stats"/>
+</a>
+
+</td>
+<td width="58%" valign="middle">
+
+I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, Designer 🎨 or beginner level ML Engineer 🤖) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️.
+
+</td>
+</tr>
+</table>
 
 <br>
 
-<img align="right" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="340" alt="Tech stack animation">
+<table>
+<tr>
+<td width="58%" valign="top">
 
 <h2>🧐 More About Me :</h2>
 
@@ -25,23 +41,20 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
 👨🏻‍💻 Explore my projects and experiments on GitHub. <br>
 💬 Got a tech question? Let's talk. <br>
 📫 My LinkedIn inbox is always open. <br>
-📚 Usually found somewhere between a good book and a plot twist. <br>
+📚 Usually found somewhere between a good book and a plot twist.
 
-<br><br><br>
+</td>
+<td width="42%" valign="middle" align="center">
 
-<h2>🧩 LeetCode Stats</h2>
+<img src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="100%" alt="Tech Stack Animation">
 
-<p align="center">
-  <a href="https://leetcode.com/u/Deepti31/">
-    <img
-      src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=400&height=160&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8"
-      width="50%"
-      alt="LeetCode Contest Stats"
-    />
-  </a>
-</p>
+</td>
+</tr>
+</table>
 
 <br>
+
+
 <h2>🔨 Languages and Tools :</h2>
 
 <h3>Languages</h3>
