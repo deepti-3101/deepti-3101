@@ -34,23 +34,10 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
 <p align="center">
   <a href="https://leetcode.com/u/Deepti31/">
     <img
-      src="https://leetcard.jacoblin.cool/Deepti31?width=500&theme=dark&font=Baloo_2&colors=0d1117,161b22,c9d1d9,ffffff,58a6ff,79c0ff,388bfd,1f6feb"
-      width="49%"
-      alt="LeetCode Problem Solving Stats"
-    />
-  </a>
-  <a href="https://leetcard.jacoblin.cool/Deepti31?ext=contest">
-    <img
-      src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&width=500&theme=dark&font=Baloo_2&colors=0d1117,161b22,c9d1d9,ffffff,58a6ff,79c0ff,388bfd,1f6feb"
-      width="49%"
+      src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&theme=dark&font=Baloo_2&width=500&colors=0D1117,161B22,C9D1D9,FFFFFF,58A6FF,79C0FF,388BFD,1F6FEB"
+      width="65%"
       alt="LeetCode Contest Stats"
     />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Deepti31/">
-    <img src="https://img.shields.io/badge/View%20LeetCode%20Profile-0077B5?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
 </p>
 
