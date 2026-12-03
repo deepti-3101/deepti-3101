@@ -1,17 +1,11 @@
-
 <h1>Hello<span class="wave">👋</span>, I’m Deepti!</h1>
-
 <div id="header">
   <img src="https://media.giphy.com/media/AXtFMwP1ZvjZSBtmGk/giphy.gif" width="200"/>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/deepti-arunachalam/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn Badge"/></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:arunachalam.deepti@gmail.com"><img src="https://img.shields.io/badge/gmail-red?style=for-the-badge&logo=gmail&logoColor=white" width="77.8" alt="Gmail Badge"/></a>&nbsp;&nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt="Profile Views"/>
 </div>
-
 <hr>
-
-<!-- LEETCODE STATS & INTRODUCTION -->
-
 <p>
   <a href="https://leetcode.com/u/Deepti31/">
     <img align="left" width="50%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=100&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
@@ -19,7 +13,6 @@
 
   I am a versatilist and easily adapt to different hats (Full Stack Web Developer, App Developer, Designer or beginner level ML Engineer ) depending on what the project requires. I love exploring new tech stacks and leveraging them to build cool stuff .
 </p>
-
 
 <h3>🧐 More About Me :</h3>
 
@@ -30,9 +23,6 @@
 💬 Got a tech question? Let's talk. <br>
 📫 My LinkedIn inbox is always open. <br>
 📚 Usually found somewhere between a good book and a plot twist. <br>
-
-
-<!-- LANGUAGES AND TOOLS -->
 
 <h2>🔨 Languages and Tools :</h2>
 
@@ -90,8 +80,6 @@
   <img src="https://cdn.simpleicons.org/confluence" title="Confluence" alt="Confluence" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/latex" title="LaTeX" alt="LaTeX" width="40" height="40"/>
 </p>
-
-<!-- GITHUB STATS -->
 
 📊 My GitHub Stats :<br><br>
 
