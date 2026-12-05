@@ -10,12 +10,9 @@
   <a href="https://leetcode.com/u/Deepti31/">
     <img align="left" width="50%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=100&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
   </a>
-
   I am a versatilist and easily adapt to different hats (Full Stack Web Developer, App Developer, Designer or beginner level ML Engineer ) depending on what the project requires. I love exploring new tech stacks and leveraging them to build cool stuff .
 </p>
-
 <h3>🧐 More About Me :</h3>
-
 🔭 Currently building things with Angular. <br>
 🤝 Always up for collaborating on Python projects. <br>
 🌱 Currently navigating the art of switching jobs. Wish me luck! <br>
@@ -23,11 +20,8 @@
 💬 Got a tech question? Let's talk. <br>
 📫 My LinkedIn inbox is always open. <br>
 📚 Usually found somewhere between a good book and a plot twist. <br>
-
 <h2>🔨 Languages and Tools :</h2>
-
 <h3>💻 Languages, Frameworks & Libraries</h3>
-
 <p align="left">
   <img src="https://cdn.simpleicons.org/javascript" title="JavaScript" alt="JavaScript" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/kotlin" title="Kotlin" alt="Kotlin" width="40" height="40"/>
@@ -45,17 +39,13 @@
   <img src="https://cdn.simpleicons.org/electron" title="Electron" alt="Electron" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/bootstrap" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>
 </p>
-
 <h3>🗄️ Databases & Cloud</h3>
-
 <p align="left">
   <img src="https://cdn.simpleicons.org/mysql" title="MySQL" alt="MySQL" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/mongodb" title="MongoDB" alt="MongoDB" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/firebase" title="Firebase" alt="Firebase" width="40" height="40"/>
 </p>
-
 <h3>🤖 AI, Data Science & Design</h3>
-
 <p align="left">
   <img src="https://cdn.simpleicons.org/anaconda" title="Anaconda" alt="Anaconda" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/jupyter" title="Jupyter" alt="Jupyter" width="40" height="40"/>
@@ -64,9 +54,7 @@
   <img src="https://cdn.simpleicons.org/figma" title="Figma" alt="Figma" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/blender" title="Blender" alt="Blender" width="40" height="40"/>
 </p>
-
 <h3>🛠️ Developer Tools & Platforms</h3>
-
 <p align="left">
   <img src="https://cdn.simpleicons.org/git" title="Git" alt="Git" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/bitbucket" title="Bitbucket" alt="Bitbucket" width="40" height="40"/>
