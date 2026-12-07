@@ -6,12 +6,14 @@
   <img src="https://komarev.com/ghpvc/?username=deepti-3101&style=flat-square&color=blue" width="130" alt="Profile Views"/>
 </div>
 <hr>
+
 <p>
   <a href="https://leetcode.com/u/Deepti31/">
     <img align="left" width="50%" src="https://leetcard.jacoblin.cool/Deepti31?ext=contest&font=Baloo_2&width=500&height=100&colors=000000,000000,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF,00A5EF&border=2&radius=8" alt="LeetCode Contest Stats"/>
   </a>
   I am a versatilist and easily adapt to different hats (Full Stack Web Developer, App Developer, Designer or beginner level ML Engineer ) depending on what the project requires. I love exploring new tech stacks and leveraging them to build cool stuff .
 </p>
+
 <h3>🧐 More About Me :</h3>
 🔭 Currently building things with Angular. <br>
 🤝 Always up for collaborating on Python projects. <br>
@@ -54,6 +56,7 @@
   <img src="https://cdn.simpleicons.org/figma" title="Figma" alt="Figma" width="40" height="40"/>
   <img src="https://cdn.simpleicons.org/blender" title="Blender" alt="Blender" width="40" height="40"/>
 </p>
+
 <h3>🛠️ Developer Tools & Platforms</h3>
 <p align="left">
   <img src="https://cdn.simpleicons.org/git" title="Git" alt="Git" width="40" height="40"/>
